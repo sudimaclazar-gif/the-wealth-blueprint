@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sudimaclazar-gif.github.io/the-wealth-blueprint/sitemap.xml
